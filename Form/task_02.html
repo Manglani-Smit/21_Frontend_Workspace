@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <table align="center">
+        <caption><u>Student Registeration Form Using Table in HTML</u></caption>
+        <form>
+            <tr>
+                <td><label>First Name:</label></td>
+                <td><input type="text" pattern="[A-Za-z]{3,50}" maxlength="50" placeholder="Ghanendra" required></td>
+            </tr>
+            <tr>
+                <td><label>Last Name:</label></td>
+                <td><input type="text" pattern="[A-Za-z]{3,50}" maxlength="50" placeholder="Yadav" required></td>
+            </tr>
+            <tr>
+                <td><label>Email:</label></td>
+                <td><input type="email" pattern="[A-Za-z][0-9]+@\.+[a-z]{2,}" placeholder="yghanendra@gmail.com"
+                        required></td>
+            </tr>
+            <tr>
+                <td><label>Mobile:</label></td>
+                <td><input type="tel" pattern="[6-9][0-9]{9}" maxlength="10" required></td>
+            </tr>
+            <tr>
+                <td><label>Gender:</label></td>
+                <td><input type="radio" name="Gender">Male
+                    <input type="radio" name="Gender">Female
+                </td>
+            </tr>
+            <tr>
+                <td><label>Date Of Birth:</label></td>
+                <td><input type="date" required></td>
+            </tr>
+            <tr>
+                <td><label>Address:</label></td>
+                <td><textarea name="address" rows="7" cols="30" required></textarea></td>
+            </tr>
+            <tr>
+                <td><label>City:</label></td>
+                <td><input type="text" placeholder="Banglore" maxlength="50" required pattern="[A-Za-z]{3,50}"></td>
+            </tr>
+            <tr>
+                <td><label>Pincode:</label></td>
+                <td><input type="number" placeholder="560068" maxlength="6" required pattern="[1-9]{6}"></td>
+            </tr>
+            <tr>
+                <td><label>State:</label></td>
+                <td><input type="text" placeholder="Karnataka" maxlength="50" required pattern="[A-Za-z]{3,50}"></td>
+            </tr>
+            <tr>
+                <td><label>Country:</label></td>
+                <td><input type="text" placeholder="India"></td>
+            </tr>
+            <tr>
+                <td><label>Hobbies:</label></td>
+                <td><input type="checkbox">Drawing
+                    <input type="checkbox">Singing
+                    <input type="checkbox">Dancing
+                    <input type="checkbox">Sketching <br>
+                    <input type="checkbox">others<input type="text" placeholder="Ex Teaching" pattern="[A-Za-z]{6,50}"
+                        maxlength="50">
+                </td>
+            </tr>
+            <tr>
+                <td><label>Qualification:</label></td>
+                <td> <br> <input type="checkbox">High School(10th) <br>
+                    <input type="checkbox">Higher School(12th) <br>
+                    <input type="checkbox">Graduation(Bacherlors) <br>
+                    <input type="checkbox">Post Graduation(Masters) <br>
+                    <input type="checkbox">Phd
+                </td>
+            </tr>
+            <tr>
+                <td><label>Courses <br> Applied For:</label></td>
+                <td> <br> <input type="checkbox">BCA(Bacherlors of Computer Application) <br>
+                    <input type="checkbox">B.Com(Bacherlors of Commerce) <br>
+                    <input type="checkbox">B.Sc(Bacherlors of Science) <br>
+                    <input type="checkbox">BA(Bacherlors of Arts) <br>
+                    <input type="checkbox">MCA(Masters of Computer Application) <br>
+                    <input type="checkbox">M.Com(Masters of Commerce) <br>
+                    <input type="checkbox">M.Sc(Masters of Science) <br>
+                    <input type="checkbox">MA(Masters of Arts) <br>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center"> <br> <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+        </form>
+    </table>
+</body>
+
+</html>
